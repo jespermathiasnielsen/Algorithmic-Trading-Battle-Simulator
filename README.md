@@ -23,7 +23,7 @@ Animated head-to-head backtest comparison of five trading strategies. Strategies
 ## Installation
 
 ```bash
-git clone https://github.com/jespermathiasnielsen/Algorithmic-Trading-Battle-Simulator.git
+git clone https://github.com/ctrl-jesper/Algorithmic-Trading-Battle-Simulator.git
 cd Algorithmic-Trading-Battle-Simulator
 pip install -r requirements.txt
 ```
